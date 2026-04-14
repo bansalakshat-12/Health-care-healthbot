@@ -1,0 +1,14 @@
+Flu:
+Flu is a viral infection affecting the respiratory system. It spreads through droplets when infected people cough or sneeze. Symptoms include high fever, fatigue, cough, sore throat, and body aches. Treatment includes rest, hydration, and antiviral medications.
+
+Common Cold:
+A common viral infection of the nose and throat. Symptoms include sneezing, mild fever, cough, and congestion. It is usually harmless and resolves within a few days.
+
+Tuberculosis:
+A bacterial infection that primarily affects the lungs. It spreads through airborne droplets. Symptoms include persistent cough, fatigue, weight loss, night sweats, and fever.
+
+Heart Attack:
+A medical emergency caused by blockage of blood flow to the heart. Symptoms include chest pain, shortness of breath, sweating, and nausea.
+
+Pneumonia:
+An infection that inflames air sacs in the lungs. Symptoms include cough, fever, chills, and difficulty breathing.
